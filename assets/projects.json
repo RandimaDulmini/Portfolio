@@ -1,0 +1,26 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "title": "Customized Foundation & Lipstick Machine",
+            "type": "Smart Beauty Device | Product Innovation",
+            "description": "A smart beauty device that scans customer skin tone and produces personalized foundation and lipstick products.",
+            "callout": "Designed to support a more personalized beauty experience through skin tone scanning, tailored formulation, and automated product output.",
+            "featured": true,
+            "badge": "Featured Project",
+            "linkUrl": "",
+            "linkLabel": "Request project link",
+            "image": "",
+            "tags": [
+                "Product Innovation",
+                "Automation",
+                "Customer Experience"
+            ],
+            "highlights": [
+                "Skin tone scanning",
+                "Personalized cosmetic output",
+                "Customer-focused beauty technology"
+            ]
+        }
+    ]
+}
